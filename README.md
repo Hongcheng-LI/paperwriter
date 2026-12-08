@@ -36,7 +36,7 @@
 在你的 Agent 工具中直接说：
 
 ```text
-请把 [https://github.com/Hongcheng-LI/paperwriter](https://github.com/Hongcheng-LI/paperwriter)
+请把 https://github.com/Hongcheng-LI/paperwriter
 安装为我的本地 skill，目录名用 paperwriter。
 ```
 
@@ -50,20 +50,20 @@ Agent 会自行拉取仓库并放到对应的 skills 目录；若本机缺少 gi
 
 ```bash
 # Codex 示例
-git clone [https://github.com/Hongcheng-LI/paperwriter.git](https://github.com/Hongcheng-LI/paperwriter.git) "${CODEX_HOME:-$HOME/.codex}/skills/paperwriter"
+git clone https://github.com/Hongcheng-LI/paperwriter.git "${CODEX_HOME:-$HOME/.codex}/skills/paperwriter"
 
 # Claude Code 示例
-git clone [https://github.com/Hongcheng-LI/paperwriter.git](https://github.com/Hongcheng-LI/paperwriter.git) "$HOME/.claude/skills/paperwriter"
+git clone https://github.com/Hongcheng-LI/paperwriter.git "$HOME/.claude/skills/paperwriter"
 ```
 
 - **Windows (PowerShell)**：
 
 ```powershell
 # Codex 示例
-git clone [https://github.com/Hongcheng-LI/paperwriter.git](https://github.com/Hongcheng-LI/paperwriter.git) "$env:USERPROFILE\.codex\skills\paperwriter"
+git clone https://github.com/Hongcheng-LI/paperwriter.git "$env:USERPROFILE\.codex\skills\paperwriter"
 
 # Claude Code 示例
-git clone [https://github.com/Hongcheng-LI/paperwriter.git](https://github.com/Hongcheng-LI/paperwriter.git) "$env:USERPROFILE\.claude\skills\paperwriter"
+git clone https://github.com/Hongcheng-LI/paperwriter.git "$env:USERPROFILE\.claude\skills\paperwriter"
 ```
 
 已有同名安装时，先保留本地定制内容，再同步更新，不直接覆盖。
