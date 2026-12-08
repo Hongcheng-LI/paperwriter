@@ -30,13 +30,13 @@ Use one combined Gate 2 for evidence choices and the blueprint. Author acceptanc
 
 Default writing order: Results with Methods, Discussion/Conclusions as applicable, Introduction, then Abstract/Title calibration. Adapt to article type and existing drafts. For each passage retrieve multi-source rhetorical patterns with paragraph context, consult the claim map and compose new language. Save external citations only where passages actually support the assertion.
 
-Apply style through concrete choices (information order, transitions, detail, tense); avoid forced sentence-length limits, superlatives, fixed author mimicry or copying source wording with data substitutions.
+Apply style through concrete choices learned from the target-journal and optional preference corpora—covering domain register and lexical restraint, syntactic structures, sentence-length rhythm, intra-paragraph logical layout, cross-sentence repetition control, and conciseness. Avoid forced word-count caps per sentence, generic inflated LLM phrasing, superlatives, fixed author mimicry, or copying source wording with data substitutions.
 
 ## From argument to readable prose
 
 Editorial selection belongs in the first draft, not only a later revision. Raw records determine facts but are not a manuscript outline. Before expanding them into prose, select the information needed for the section's purpose, assign supporting detail a destination, and choose a reader-friendly order. Do not deliver an exhaustive record transcription that requires the author to seek another editor for basic compression and prioritization.
 
-Before drafting a section, state its intended takeaway and the evidence sequence briefly in the blueprint or working notes; do not create a new approval gate. Determine each paragraph's distinct job and its connection to the next. Then compose the paragraph from project facts and the learned organizational pattern, not by paraphrasing a source sentence. Evidence records support the writing; their field order should not dictate the prose.
+Before drafting a section, state its intended takeaway and the evidence sequence briefly in the blueprint or working notes; do not create a new approval gate. Determine each paragraph's distinct job and its connection to the next. Then compose the paragraph from project facts and the learned organizational and micro-style patterns, not by paraphrasing a source sentence. Evidence records support the writing; their field order should not dictate the prose.
 
 - Introduction: select background examples for the inference they enable. Explain how prior knowledge leads to the present question or justified extension, rather than listing studies and appending “therefore”. Do not force an unanswered-question narrative onto a descriptive study, invent a scarcity claim, or call routine continuation necessary without support. The final paragraph should identify what this work actually investigates and contributes at the strength its evidence permits.
 - Results and discussion: present the observations needed to reach a particular finding, followed by a proportionate interpretation. Use differential comparison for genuinely related cases after establishing the shared basis; retain the observations needed to support each difference and uncertainty. Avoid both a raw-data dump and conclusions stripped of their decisive evidence. The scientific question determines whether an integrated or separate Discussion fits.
@@ -89,7 +89,13 @@ Canonical manuscript: agree one authoritative editable file and record its path 
 Revision passes:
 1. Scientific: data, methods, controls, scope, claims and citation support.
 2. Structural: reasoning order, repetition, figures, limitations and SI.
-3. Language: terminology, journal patterns, readability and optional preferences.
+3. Language: terminology, journal/preference micro-style alignment, and readability. Specifically check six dimensions against the learned corpus:
+   - Lexical choices & domain register: replace generic inflated LLM words with precise, restrained domain verbs and qualifiers.
+   - Syntactic structures: match section-appropriate voice and clause structures without copying source templates.
+   - Sentence-length rhythm: vary short and long sentences naturally rather than producing uniform medium-length cadence.
+   - Intra-paragraph logical flow: rely on clear topic-comment progression and evidence continuity instead of overusing explicit linkers (*Furthermore*, *Moreover*, *In addition*).
+   - Cross-sentence repetition: keep core technical terms consistent while removing monotonous sentence openings and repeated syntactic frames.
+   - Redundancy & conciseness: trim filler phrases and wordy padding without dropping essential conditions, controls, uncertainty, or scientific qualifiers.
 Log material changes with source and affected claim IDs. Never strengthen a claim in the language pass.
 
 Use actual available tools for charts and document exports; prefer editable source figures. Render and inspect final layouts. A graphical abstract or cover letter is generated only when required/requested and supported by the project.
